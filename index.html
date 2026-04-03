@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เวลามาตรฐานประเทศไทย - NIMT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+    <main class="tv-container">
+        <header class="logo-area">
+            <h1 class="main-title">
+                <img src="https://www.nimt.or.th/Logo-NIMT.png" alt="NIMT Logo" class="nimt-logo">
+                <div class="title-text">
+                    <span class="thai-title">สถาบันมาตรวิทยาแห่งชาติ</span>
+                    <span class="eng-title">National Institute of Metrology (Thailand)</span>
+                </div>
+            </h1>
+        </header>
+
+        <section class="clock-display">
+            <h1 class="text">
+                เวลามาตรฐานประเทศไทย
+            </h1>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <span class="colon">:</span>
+                <span id="minutes">00</span>
+                <span class="colon">:</span>
+                <span id="seconds">00</span>
+                <span class="ms-label">.</span>
+                <span id="milliseconds">000</span>
+                <div id="inline-sync-dot" class="sync-indicator"></div>
+            </div>
+            <div class="date-box">
+                <p id="full-date">-- -- ----</p>
+            </div>
+        </section>
+
+        <footer class="footer-info">
+            <div id="sync-status" class="status-container">
+                <div class="status-dot"></div>
+                <span id="status-text">กําลังเชื่อมต่อ...</span>
+            </div>
+            <div id="sync-info" class="detailed-info"></div>
+
+            <div id="server-selector" class="server-selector hidden">
+                <button class="server-btn" data-server="time1.nimt.or.th">time1</button>
+                <button class="server-btn" data-server="time2.nimt.or.th">time2</button>
+                <button class="server-btn" data-server="time3.nimt.or.th">time3</button>
+                <button class="server-btn" data-server="time4.nimt.or.th">time4</button>
+                <button class="server-btn" data-server="time5.nimt.or.th">time5</button>
+            </div>
+        </footer>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>
